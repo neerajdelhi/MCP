@@ -1,0 +1,15 @@
+
+{
+    "mcpServers": {
+      "developer-tools": {
+        "command": "uv",
+        "args": [
+          "--directory",
+          "/Users/YOUR_USERNAME/development/python/mcp/developer-tools-mcp",
+          "run",
+          "server.py"
+        ]
+      }
+    }
+  }
+  
